@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Unbounded", "Manrope", ui-sans-serif, sans-serif;
+  --color-ink: #0e2a24;
+  --color-ink-2: #14392f;
+  --color-paper: #f5f3ec;
+  --color-paper-2: #ebe8dc;
+  --color-sig: #e8721a;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink); }
+section[id] { scroll-margin-top: 80px; }
+
+@keyframes dash { to { stroke-dashoffset: -40; } }
+.animate-dash { animation: dash 2.5s linear infinite; }
+@keyframes pulse-ring { 0% { r: 4; opacity: .8 } 100% { r: 14; opacity: 0 } }
+.pulse-ring { animation: pulse-ring 2s ease-out infinite; }
+html, body { overflow-x: hidden; }
